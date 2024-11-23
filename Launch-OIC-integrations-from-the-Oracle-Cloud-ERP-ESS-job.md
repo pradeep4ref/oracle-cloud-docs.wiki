@@ -5,19 +5,8 @@ There’s a straightforward and speedy way to initiate Oracle Cloud Integration 
 1. AppDriven OIC integration that returns an XML payload.
 1. An ESS job paired with a BIP report that can initiate an HTTP request
 
-### Configurations:
-1. HTTP Connection in Oracle Cloud ERP Data Sources comprised of the OIC base URL
-
-**Navigation:** _Oracle Cloud ERP_ → _Tools_ → _Reports and Analytics_ → _Administration_ → _Manage Publisher_ → _Data Sources_ → _HTTP Connect_
-
-![image](https://github.com/user-attachments/assets/204dff56-05ce-4858-ab10-13207a1a694c)
-
-**Note:** To establish an HTTP connection, Oracle Cloud ERP requires a basic username and password. As of now, there are no other authentication options, such as OAuth, that can be used for this connection. Thus, we need a dedicated service user with limited permissions to trigger OIC integrations.
-
-We’ve proposed an enhancement in the Oracle Idea Lab to improve security options for HTTP sources. If you’re interested in more secure configuration choices, we’d love your support with an upvote!
-
 ### Approach:
-#### OIC
+#### OIC Changes
 Develop an AppDriven integration capable of producing a response that looks like the following XML.
 
 ```
@@ -46,4 +35,26 @@ Once the AppDriven integration is developed, we need to find the Endpoint URL fo
 
 ![image](https://github.com/user-attachments/assets/9dcfc306-adaa-471a-88ab-8f6fd4fec77c)
 
+#### ERP Changes
 
+Configure HTTP Connection in Oracle Cloud ERP Data Sources comprised of the OIC base URL
+
+**Navigation:** _Oracle Cloud ERP_ → _Tools_ → _Reports and Analytics_ → _Administration_ → _Manage Publisher_ → _Data Sources_ → _HTTP Connect_
+
+![image](https://github.com/user-attachments/assets/204dff56-05ce-4858-ab10-13207a1a694c)
+
+**Note:** To establish an HTTP connection, Oracle Cloud ERP requires a basic username and password. As of now, there are no other authentication options, such as OAuth, that can be used for this connection. Thus, we need a dedicated service user with limited permissions to trigger OIC integrations.
+
+We’ve proposed an enhancement in the Oracle Idea Lab to improve security options for HTTP sources. If you’re interested in more secure configuration choices, we’d love your support with an upvote!
+
+Develop a BIP Report by leveraging an HTTP data source created in previous step
+
+![image](https://github.com/user-attachments/assets/7386ef40-2dc0-4a64-81dc-5d961fcd9ecb)
+
+![image](https://github.com/user-attachments/assets/5094ed63-1479-463b-94b2-13a3b89369ea)
+
+![image](https://github.com/user-attachments/assets/fbf95415-6d12-40f3-aef6-256c457738a8)
+
+**Note:** Few things to keep in mind while designing BIP report
+1. Since the base OIC URL is configured in the HTTP connection, we should specify the endpoint URL by leaving out the base URL.
+1. We should create all the parameters required to call the OIC integrations as BIP parameters and map the parameters accordingly.
