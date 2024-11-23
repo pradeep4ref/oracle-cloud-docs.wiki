@@ -67,7 +67,7 @@ Create an ESS job to trigger BIP report
 
 ![image](https://github.com/user-attachments/assets/66a80667-6515-4769-9298-240be50ff8b1)
 
-#### Testing
+### Testing
 Submit the ESS job from ERP
 
 ![image](https://github.com/user-attachments/assets/4ce7bfe3-9637-4931-8b7a-d685b5e6e456)
@@ -75,4 +75,3 @@ Submit the ESS job from ERP
 Review the integration submitted in OIC
 
 ![image](https://github.com/user-attachments/assets/83280916-5f61-4589-b063-18aa7424ddd0)
-
