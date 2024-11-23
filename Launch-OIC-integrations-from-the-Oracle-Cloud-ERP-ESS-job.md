@@ -7,6 +7,7 @@ There’s a straightforward and speedy way to initiate Oracle Cloud Integration 
 
 ### Approach:
 #### OIC Changes
+##### Develop an OIC Integration
 Develop an AppDriven integration capable of producing a response that looks like the following XML.
 
 ```
@@ -37,6 +38,7 @@ Once the AppDriven integration is developed, we need to find the Endpoint URL fo
 
 #### ERP Changes
 
+##### Configure HTTP Connection
 Configure HTTP Connection in Oracle Cloud ERP Data Sources comprised of the OIC base URL
 
 **Navigation:** _Oracle Cloud ERP_ → _Tools_ → _Reports and Analytics_ → _Administration_ → _Manage Publisher_ → _Data Sources_ → _HTTP Connect_
@@ -47,6 +49,7 @@ Configure HTTP Connection in Oracle Cloud ERP Data Sources comprised of the OIC 
 
 We’ve proposed an enhancement in the Oracle Idea Lab to improve security options for HTTP sources. If you’re interested in more secure configuration choices, we’d love your support with an upvote!
 
+##### Design a BIP Report
 Develop a BIP Report by leveraging an HTTP data source created in previous step
 
 ![image](https://github.com/user-attachments/assets/7386ef40-2dc0-4a64-81dc-5d961fcd9ecb)
@@ -58,3 +61,18 @@ Develop a BIP Report by leveraging an HTTP data source created in previous step
 **Note:** Few things to keep in mind while designing BIP report
 1. Since the base OIC URL is configured in the HTTP connection, we should specify the endpoint URL by leaving out the base URL.
 1. We should create all the parameters required to call the OIC integrations as BIP parameters and map the parameters accordingly.
+
+##### Configure an ESS job
+Create an ESS job to trigger BIP report
+
+![image](https://github.com/user-attachments/assets/66a80667-6515-4769-9298-240be50ff8b1)
+
+#### Testing
+Submit the ESS job from ERP
+
+![image](https://github.com/user-attachments/assets/4ce7bfe3-9637-4931-8b7a-d685b5e6e456)
+
+Review the integration submitted in OIC
+
+![image](https://github.com/user-attachments/assets/83280916-5f61-4589-b063-18aa7424ddd0)
+
