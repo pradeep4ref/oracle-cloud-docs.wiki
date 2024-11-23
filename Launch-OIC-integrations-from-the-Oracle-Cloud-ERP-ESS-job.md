@@ -47,7 +47,7 @@ Configure HTTP Connection in Oracle Cloud ERP Data Sources comprised of the OIC 
 
 **Note:** To establish an HTTP connection, Oracle Cloud ERP requires a basic username and password. As of now, there are no other authentication options, such as OAuth, that can be used for this connection. Thus, we need a dedicated service user with limited permissions to trigger OIC integrations.
 
-We’ve proposed an enhancement in the Oracle Idea Lab to improve security options for HTTP sources. If you’re interested in more secure configuration choices, we’d love your support with an upvote!
+We’ve proposed an enhancement in the [Oracle Idea Lab](https://community.oracle.com/products/oracleanalytics/discussion/23374) to improve security options for HTTP sources. If you’re interested in more secure configuration choices, we’d love your support with an upvote!
 
 ##### Design a BIP Report
 Develop a BIP Report by leveraging an HTTP data source created in previous step
