@@ -1,0 +1,1 @@
+**Disclaimer:** All views and code in this repository are based on my personal experience. Please review and test the code thoroughly, as you may need to make corrections or adjustments for appropriate usage in your specific context.
