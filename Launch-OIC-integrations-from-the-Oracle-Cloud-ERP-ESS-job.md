@@ -76,5 +76,5 @@ Review the integration submitted in OIC
 
 ![image](https://github.com/user-attachments/assets/83280916-5f61-4589-b063-18aa7424ddd0)
 
-I've included some sample code for your reference. Please make any necessary configurations to ensure it works in your environment.
-[Sample Code.zip](https://github.com/user-attachments/files/17878402/Sample.Code.zip)
+I've included some sample code ([Sample Code.zip](https://github.com/user-attachments/files/17878402/Sample.Code.zip)) for your reference. Please make any necessary configurations to ensure it works in your environment.
+
