@@ -37,3 +37,25 @@ SELECT pu.user_guid
  ORDER BY pu.username
         , pr.role_name;
 ```
+
+### Role Listing Query
+**Purpose:** This query generates a comprehensive role catalog report that provides detailed metadata about all available roles in Oracle Fusion ERP along with current assignment statistics. It serves as a master inventory of roles with usage analytics for role governance and optimization.
+
+```
+SELECT pr.role_guid
+     , pr.role_common_name
+     , pr.role_name
+     , pr.description
+     , pr.abstract_role
+     , pr.job_role
+     , pr.data_role
+     , pr.active_flag
+     , (SELECT COUNT(1)
+          FROM per_user_roles pur
+         WHERE SYSDATE BETWEEN NVL(pur.start_date, SYSDATE) AND NVL(pur.end_date, SYSDATE + 1)
+           AND pur.active_flag = 'Y'
+           AND pur.role_id = pr.role_id) assignment_count
+  FROM per_roles_dn_vl pr
+ ORDER BY pr.role_name;
+```
+
