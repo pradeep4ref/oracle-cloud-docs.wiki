@@ -4,7 +4,7 @@
    It provides detailed information about user accounts, their associated roles, and assignment status
    including both current and historical data with proper effective dates support.
 
-```
+```sql
 SELECT pu.user_guid
      , pu.username
      , papf.person_number employee_number
@@ -41,7 +41,7 @@ SELECT pu.user_guid
 ### Role Listing Query
 **Purpose:** This query generates a comprehensive role catalog report that provides detailed metadata about all available roles in Oracle Fusion ERP along with current assignment statistics. It serves as a master inventory of roles with usage analytics for role governance and optimization.
 
-```
+```sql
 SELECT pr.role_guid
      , pr.role_common_name
      , pr.role_name
