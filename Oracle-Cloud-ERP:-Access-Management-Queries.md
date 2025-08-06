@@ -29,10 +29,12 @@ SELECT pu.user_guid
      , per_users pu
  WHERE pur.role_id = pr.role_id
    AND pu.user_id = pur.user_id
-   AND SYSDATE BETWEEN ppnf.effective_start_date (+) AND ppnf.effective_end_date (+)
+   AND SYSDATE BETWEEN ppnf.effective_start_date (+) 
+                   AND ppnf.effective_end_date (+)
    AND ppnf.name_type(+)  =  'GLOBAL'
    AND ppnf.person_id (+) = papf.person_id
-   AND SYSDATE BETWEEN papf.effective_start_date (+) AND papf.effective_end_date (+)
+   AND SYSDATE BETWEEN papf.effective_start_date (+) 
+                   AND papf.effective_end_date (+)
    AND pu.person_id = papf.person_id (+)
  ORDER BY pu.username
         , pr.role_name;
@@ -52,7 +54,8 @@ SELECT pr.role_guid
      , pr.active_flag
      , (SELECT COUNT(1)
           FROM per_user_roles pur
-         WHERE SYSDATE BETWEEN NVL(pur.start_date, SYSDATE) AND NVL(pur.end_date, SYSDATE + 1)
+         WHERE SYSDATE BETWEEN NVL(pur.start_date, SYSDATE) 
+                           AND NVL(pur.end_date, SYSDATE + 1)
            AND pur.active_flag = 'Y'
            AND pur.role_id = pr.role_id) assignment_count
   FROM per_roles_dn_vl pr
