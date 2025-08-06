@@ -1,5 +1,5 @@
 ### User Listing Query
-**Purpose: **
+**Purpose:**
    The following query generates a comprehensive user role assignment report for Oracle Fusion ERP applications.
    It provides detailed information about user accounts, their associated roles, and assignment status
    including both current and historical data with proper effective dates support.
