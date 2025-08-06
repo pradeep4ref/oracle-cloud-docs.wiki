@@ -61,7 +61,7 @@ SELECT pr.role_guid
   FROM per_roles_dn_vl pr
  ORDER BY pr.role_name;
 ```
-### User Role & Security Context Listing Report
+### User Role & Security Context Listing Query
 **Purpose:**
    The following query generates a comprehensive user security context report that combines both role assignments and data security assignments into a single detailed view. It provides complete visibility into user access patterns across all Oracle Fusion ERP modules with specific security context details.
 
