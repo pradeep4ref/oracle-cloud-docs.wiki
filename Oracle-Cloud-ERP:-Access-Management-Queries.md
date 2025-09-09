@@ -118,8 +118,8 @@ SELECT pu.username
      , per_roles_dn_vl pr
      , per_user_roles pur
      , per_users pu
- WHERE pr.role_common_name = fur.role_name
-   AND pu.user_guid = fur.user_guid
+ WHERE pr.role_common_name = fur.role_name (+)
+   AND pu.user_guid = fur.user_guid (+)
   -- AND SYSDATE BETWEEN NVL(fur.start_date_active, SYSDATE) AND NVL(fur.end_date_active, SYSDATE + 1)
   -- AND fur.active_flag = 'Y'
    AND pur.role_id = pr.role_id
